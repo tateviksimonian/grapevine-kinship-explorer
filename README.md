@@ -1,8 +1,10 @@
 # Grapevine Kinship Explorer
 
-The Grapevine Kinship Explorer is an interactive browser tool for exploring genetic relationships among Caucasian grapevine accessions. It brings together pairwise kinship estimates from KING, accession metadata, and population-genetic results in a single interface.
+The Grapevine Kinship Explorer is an interactive tool in development for exploring
+genetic relationships among Caucasian grapevine accessions.
 
-**Status:** Beta.
+**Status: In development.** The source code and interactive Explorer are planned
+for public release alongside the associated manuscript.
 
 ## Quick start
 
